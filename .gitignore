@@ -1,0 +1,6 @@
+*
+# repo
+!.github
+!.github/**
+!.gitignore
+!README.md
