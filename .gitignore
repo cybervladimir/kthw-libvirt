@@ -4,3 +4,8 @@
 !.github/**
 !.gitignore
 !README.md
+
+# terraform
+!terraform/
+!terraform/*.tf
+!terraform/terraform.tfvars.example
