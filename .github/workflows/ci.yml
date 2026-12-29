@@ -30,7 +30,9 @@ jobs:
 
   terraform:
     runs-on: ubuntu-latest
-    working-directory: terraform
+    defaults:
+      run:
+        working-directory: terraform
     timeout-minutes: 15
     steps:
       - name: Checkout
