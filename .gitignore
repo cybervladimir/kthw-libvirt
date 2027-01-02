@@ -6,6 +6,8 @@
 !README.md
 
 # terraform
-!terraform/
-!terraform/*.tf
-!terraform/terraform.tfvars.example
+!OpenTofu/
+!OpenTouf/variables.tf
+!OpenTofu/.terraform.lock.hcl
+!OpenTofu/*.tf
+!OpenTofu/terraform.tfvars.example
